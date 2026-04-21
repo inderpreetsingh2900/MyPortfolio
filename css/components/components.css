@@ -1,0 +1,386 @@
+/* =========================================
+   NAV LINKS
+========================================= */
+
+.nav-links ul {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Neon Hover Underline */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background: #00ffff;
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.nav-link:hover {
+    color: #00ffff;
+}
+
+/* Active link */
+.nav-link.active {
+    color: #00ffff;
+}
+
+
+/* =========================================
+   HAMBURGER
+========================================= */
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: white;
+    transition: 0.3s;
+}
+
+
+/* =========================================
+   HERO BUTTON
+========================================= */
+
+.hero-btn {
+    padding: 12px 30px;
+    border: none;
+    background: #00ffff;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    box-shadow: 0 0 15px #00ffff,
+                0 0 30px #00ffff,
+                0 0 60px #00ffff;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   SKILL CARD
+========================================= */
+
+/* Skill bar in single line */
+.skill-bar {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* space between name and bar */
+    margin-bottom: 10px;
+}
+
+/* Skill name fixed width */
+.skill-name {
+    width: 120px; /* adjust as needed */
+    text-align: left;
+    font-weight: 500;
+    color: white;
+}
+
+/* Progress bar container */
+.progress {
+    flex: 1; /* takes the remaining width */
+    height: 10px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Animated fill */
+.progress-bar {
+    width: 0;
+    height: 100%;
+    background: #00ffff;
+    border-radius: 10px;
+    transition: width 1.5s ease;
+    box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+}
+.tech-card ul{
+    list-style-type: none;
+}
+
+/* =========================================
+   PROJECT CARD
+========================================= */
+
+.project-card {
+    border-radius: 20px;
+    overflow: hidden;
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.1);
+
+    transition: transform 0.4s ease;
+    transform-style: preserve-3d;
+}
+
+/* Hover Lift */
+.project-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Project Image */
+.project-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.1);
+}
+
+/* Overlay */
+.project-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 255, 255, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+.project-card:hover .project-overlay {
+    opacity: 1;
+}
+
+/* Buttons */
+.project-btn {
+    padding: 8px 18px;
+    background: #00ffff;
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.project-btn:hover {
+    box-shadow: 0 0 15px #00ffff,
+                0 0 30px #00ffff;
+}
+
+.project-btn.outline {
+    background: transparent;
+    border: 2px solid #00ffff;
+    color: #00ffff;
+}
+
+/* Project Content */
+.project-content {
+    padding: 20px;
+}
+
+.project-content p {
+    opacity: 0.8;
+    margin-top: 10px;
+}
+
+
+/* =========================================
+   CONTACT FORM
+========================================= */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Floating Label Group */
+.input-group {
+    position: relative;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid rgba(255,255,255,0.3);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group label {
+    position: absolute;
+    left: 0;
+    top: 12px;
+    color: rgba(255,255,255,0.6);
+    pointer-events: none;
+    transition: 0.3s;
+}
+
+/* Floating effect */
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group textarea:focus + label,
+.input-group textarea:valid + label {
+    top: -12px;
+    font-size: 12px;
+    color: #00ffff;
+}
+
+/* Glow Focus */
+.input-group input:focus,
+.input-group textarea:focus {
+    border-bottom: 2px solid #00ffff;
+    box-shadow: 0 5px 10px rgba(0,255,255,0.3);
+}
+
+/* Button */
+.contact-btn {
+    padding: 12px;
+    border: none;
+    background: #00ffff;
+    color: black;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    box-shadow: 0 0 15px #00ffff,
+                0 0 30px #00ffff;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   THEME TOGGLE
+========================================= */
+
+.theme-toggle {
+    width: 50px;
+    height: 25px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50px;
+    position: relative;
+    cursor: pointer;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: background 0.3s;
+    margin-left: 20px;
+}
+
+.toggle-ball {
+    width: 21px;
+    height: 21px;
+    background: #00ffff;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: all 0.3s;
+}
+
+/* Light mode active */
+body.light .theme-toggle {
+    background: rgba(0,0,0,0.1);
+}
+
+body.light .toggle-ball {
+    left: 27px;
+    background: #ff8c00;
+}
+
+
+/* =========================================
+   PAGE LOADER
+========================================= */
+
+#preloader {
+    position: fixed;
+    inset: 0;
+    background: #0b0f19;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+
+.loader {
+    width: 50px;
+    height: 50px;
+    border: 5px solid rgba(0,255,255,0.2);
+    border-top: 5px solid #00ffff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* Spin Animation */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+
+
+/* =========================================
+   SCROLL PROGRESS BAR
+========================================= */
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: transparent;
+    z-index: 2000;
+}
+
+.scroll-bar {
+    height: 100%;
+    width: 0%;
+    background: #00ffff;
+    box-shadow: 0 0 10px #00ffff,
+                0 0 20px #00ffff;
+    transition: width 0.1s linear;
+}
+
+/* Light mode */
+body.light .scroll-bar {
+    background: #ff8c00;
+    box-shadow: 0 0 10px #ff8c00,
+                0 0 20px #ff8c00;
+}

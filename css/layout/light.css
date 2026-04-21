@@ -1,0 +1,220 @@
+/* =========================================
+   LIGHT MODE STYLES (Refined Premium)
+========================================= */
+
+body.light {
+    background: #f5f5f5;
+    color: #111;
+    transition: all 0.4s ease;
+}
+
+/* =============================
+   NAVBAR
+============================= */
+body.light .navbar {
+    background: rgba(255, 255, 255, 0.85);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+body.light .nav-link {
+    color: #111;
+    transition: color 0.3s;
+}
+
+body.light .nav-link:hover,
+body.light .nav-link.active {
+    color: #ff8c00; /* Warm glow accent */
+}
+
+/* =============================
+   HIGHLIGHT SPANS
+============================= */
+body.light .highlight {
+    color: #ff8c00;
+    text-shadow: 0 0 8px rgba(255, 140, 0, 0.6),
+                 0 0 15px rgba(255, 140, 0, 0.4);
+}
+
+/* =============================
+   BUTTONS
+============================= */
+body.light .hero-btn,
+body.light .project-btn {
+    background: #ff8c00;
+    color: #111;
+    box-shadow: 0 0 10px #ff8c00,
+                0 0 20px #ff8c00;
+    transition: all 0.3s ease;
+}
+
+body.light .hero-btn:hover,
+body.light .project-btn:hover {
+    box-shadow: 0 0 20px #ff8c00,
+                0 0 40px #ff8c00;
+    transform: translateY(-3px);
+}
+
+body.light .project-btn.outline {
+    color: #ff8c00;
+    border: 2px solid #ff8c00;
+    background: transparent;
+}
+
+/* =============================
+   CARDS (About, Skills, Projects, Contact)
+============================= */
+body.light .about-card,
+body.light .tech-card,
+body.light .project-card,
+body.light .contact-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    color: #111;
+    transition: all 0.3s ease;
+}
+
+/* =============================
+   PROGRESS BARS
+============================= */
+body.light .progress-bar {
+    background: #ff8c00;
+    box-shadow: 0 0 10px #ff8c00,
+                0 0 20px #ff8c00;
+}
+
+/* =============================
+   INPUTS & TEXTAREAS
+============================= */
+body.light input,
+body.light textarea {
+    color: #111;
+    background: transparent;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+body.light input:focus,
+body.light textarea:focus {
+    border-bottom: 2px solid #ff8c00;
+    box-shadow: 0 5px 15px rgba(255, 140, 0, 0.3);
+}
+
+/* Floating labels */
+body.light .input-group label {
+    color: rgba(0,0,0,0.6);
+}
+
+body.light .input-group input:focus + label,
+body.light .input-group input:valid + label,
+body.light .input-group textarea:focus + label,
+body.light .input-group textarea:valid + label {
+    color: #ff8c00;
+}
+
+/* =============================
+   PARTICLE CANVAS (if used in light mode)
+============================= */
+body.light #particles-canvas {
+    mix-blend-mode: difference; /* Ensures particles show nicely on light background */
+}
+
+/* =============================
+   THEME TOGGLE
+============================= */
+body.light .theme-toggle {
+    background: rgba(0,0,0,0.1);
+}
+
+body.light .toggle-ball {
+    left: 27px;
+    background: #ff8c00;
+    box-shadow: 0 0 10px #ff8c00,
+                0 0 20px #ff8c00;
+}
+
+/* =============================
+   SECTION TITLES
+============================= */
+body.light .section-title {
+    color: #111;
+    text-shadow: 0 0 5px rgba(255,140,0,0.3);
+}
+
+/* =============================
+   HERO SECTION TEXT
+============================= */
+body.light .hero-title,
+body.light .hero-desc,
+body.light .typing {
+    color: #111;
+    text-shadow: 0 0 5px rgba(255,140,0,0.2);
+}
+
+/* =============================
+   SMOOTH TRANSITIONS FOR ALL ELEMENTS
+============================= */
+body.light *,
+body.light *::before,
+body.light *::after {
+    transition: all 0.3s ease !important;
+}
+
+
+/* =========================================
+   LIGHT MODE - EDUCATION TIMELINE
+========================================= */
+
+body.light .timeline::after {
+    background: #ff8c00;
+    box-shadow: 0 0 10px #ff8c00;
+    
+}
+
+body.light .timeline-item::after {
+    background: #ff8c00;
+    box-shadow: 0 0 10px #ff8c00;
+}
+
+body.light .timeline-content {
+    background: rgba(255,255,255,0.9);
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+body.light .timeline-content h3 {
+    color: #111;
+}
+
+body.light .timeline-content p {
+    color: #333;
+}
+
+body.light .year {
+    color: #ff8c00;
+}
+
+body.light .academic-achievement {
+    background: rgba(255,255,255,0.9);
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+body.light .academic-achievement h3 {
+    color: #111;
+}
+
+body.light .academic-achievement p {
+    color: #333;
+}
+body.light .academic-achievement::before {
+    content: '';
+    position: absolute;
+    top: -22px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #ff8c00;
+    box-shadow: 0 0 10px #ff8c00;
+    
+}

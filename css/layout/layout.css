@@ -1,0 +1,424 @@
+/* =========================================
+   GLOBAL LAYOUT STYLING
+========================================= */
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0,255,255,0.15), transparent 70%);
+    top: -200px;
+    left: -200px;
+    z-index: -1;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(0,150,255,0.15), transparent 70%);
+    bottom: -200px;
+    right: -200px;
+    z-index: -1;
+}
+
+
+/* =========================================
+   NAVBAR LAYOUT
+========================================= */
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    backdrop-filter: blur(12px);
+    background: rgba(15, 23, 42, 0.6);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    z-index: 1000;
+    transition: all 0.3s ease;
+
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.highlight {
+    color: #00ffff;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-desc {
+    margin: 20px 0;
+    opacity: 0.8;
+}
+
+/* Canvas Background */
+#particles-canvas {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+/* =========================================
+   HERO FLOATING GLOW EFFECT
+========================================= */
+
+.hero-glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(0,255,255,0.35), transparent 70%);
+    filter: blur(80px);
+    z-index: 1;
+    animation: floatGlow 10s infinite alternate ease-in-out;
+}
+
+.glow1 {
+    top: 10%;
+    left: 10%;
+}
+
+.glow2 {
+    bottom: 10%;
+    right: 10%;
+}
+
+@keyframes floatGlow {
+    0% {
+        transform: translateY(0px);
+    }
+    100% {
+        transform: translateY(-40px);
+    }
+}
+
+/* =========================================
+   HERO SCROLL INDICATOR
+========================================= */
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.scroll-indicator span {
+    display: block;
+    width: 24px;
+    height: 40px;
+    border: 2px solid #00ffff;
+    border-radius: 20px;
+    position: relative;
+}
+
+.scroll-indicator span::after {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    width: 6px;
+    height: 6px;
+    background: #00ffff;
+    border-radius: 50%;
+    transform: translateX(-50%);
+    animation: scrollMove 1.8s infinite;
+}
+
+@keyframes scrollMove {
+
+    0% {
+        opacity: 0;
+        transform: translate(-50%,0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translate(-50%,10px);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%,20px);
+    }
+}
+
+/* Light mode */
+
+body.light .scroll-indicator span {
+    border-color: #ff8c00;
+}
+
+body.light .scroll-indicator span::after {
+    background: #ff8c00;
+}
+
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about {
+    position: relative;
+}
+
+.about-card {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 50px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    transition: transform 0.4s ease;
+}
+
+.about-image img {
+    width: 250px;
+    border-radius: 20px;
+}
+
+.about-content h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+.about-content p {
+    margin-bottom: 15px;
+    opacity: 0.8;
+}
+
+/* =========================================
+   TECHNICAL SKILLS
+========================================= */
+
+.tech-skills {
+    text-align: center;
+}
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.tech-card {
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: transform 0.3s ease;
+}
+
+.tech-card:hover {
+    transform: translateY(-10px);
+}
+
+.tech-card h3 {
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   PROJECTS SECTION
+========================================= */
+
+.projects {
+    text-align: center;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
+.contact {
+    text-align: center;
+}
+
+.contact-card {
+    max-width: 600px;
+    margin: auto;
+    padding: 50px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* =========================================
+   EDUCATION TIMELINE
+========================================= */
+
+.timeline {
+    position: relative;
+    margin-top: 60px;
+    padding: 20px 0;
+}
+
+/* Vertical Line */
+.timeline::after {
+    content: "";
+    position: absolute;
+    width: 4px;
+    background: #00ffff;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -2px;
+    box-shadow: 0 0 15px #00ffff;
+}
+
+/* Timeline Item */
+.timeline-item {
+    position: relative;
+    width: 50%;
+    padding: 20px 40px;
+}
+
+.timeline-item.left {
+    left: 0;
+    text-align: right;
+}
+
+.timeline-item.right {
+    left: 50%;
+}
+
+/* Neon Dot */
+.timeline-item::after {
+    content: "";
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    right: -9px;
+    background: #00ffff;
+    border-radius: 50%;
+    top: 30px;
+    box-shadow: 0 0 15px #00ffff;
+}
+
+.timeline-item.right::after {
+    left: -9px;
+}
+
+/* Card Content */
+.timeline-content {
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateY(-8px);
+}
+
+.timeline-content h3 {
+    margin-bottom: 5px;
+}
+
+.year {
+    font-size: 14px;
+    color: #00ffff;
+}
+
+.score {
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+
+.academic-achievement {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 20px 32px;
+    text-align: center;
+    border-radius: 12px;
+    margin-top: -10px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: transform 0.3s ease;
+
+}
+
+.academic-achievement.reveal.active:hover {
+    transform: translateY(-8px);
+}
+
+.academic-achievement::before {
+    content: '';
+    position: absolute;
+    top: -22px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #00e5ff;
+    box-shadow: 0 0 10px #00e5ff;
+}
+
+.academic-achievement h3 {
+    color: #ffffff;
+}
+
+.academic-achievement p {
+    color: #aaaaaa;
+}
